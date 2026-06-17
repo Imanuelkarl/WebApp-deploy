@@ -1,0 +1,863 @@
+[
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 10,
+    "levelId": 1
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 11,
+    "levelId": 2
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 13,
+    "levelId": 3
+  },
+  {
+    "noOfBlocks": 8,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 4
+  },
+  {
+    "noOfBlocks": 9,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 5
+  },
+  {
+    "noOfBlocks": 7,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 3,
+      "4": 4
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 6
+  },
+  {
+    "noOfBlocks": 11,
+    "cleared": false,
+    "colorIntegerMap": {
+      "4": 6,
+      "5": 5
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 7
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 17,
+    "levelId": 8
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 20,
+    "levelId": 9
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 27,
+    "levelId": 10
+  },
+  {
+    "noOfBlocks": 9,
+    "cleared": false,
+    "colorIntegerMap": {
+      "2": 6,
+      "5": 3
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 11
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 26,
+    "levelId": 12
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 29,
+    "levelId": 13
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 32,
+    "levelId": 14
+  },
+  {
+    "noOfBlocks": 12,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 15
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 34,
+    "levelId": 16
+  },
+  {
+    "noOfBlocks": 13,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 17
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 40,
+    "levelId": 18
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 42,
+    "levelId": 19
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 47,
+    "levelId": 20
+  },
+  {
+    "noOfBlocks": 15,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 21
+  },
+  {
+    "noOfBlocks": 16,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 22
+  },
+  {
+    "noOfBlocks": 10,
+    "cleared": false,
+    "colorIntegerMap": {
+      "4": 5,
+      "5": 5
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 23
+  },
+  {
+    "noOfBlocks": 22,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 24
+  },
+  {
+    "noOfBlocks": 21,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 25
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 50,
+    "levelId": 26
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 49,
+    "levelId": 27
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 53,
+    "levelId": 28
+  },
+  {
+    "noOfBlocks": 9,
+    "cleared": false,
+    "colorIntegerMap": {
+      "3": 5,
+      "5": 4
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 29
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 59,
+    "levelId": 30
+  },
+  {
+    "noOfBlocks": 28,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 31
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 62,
+    "levelId": 32
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 60,
+    "levelId": 33
+  },
+  {
+    "noOfBlocks": 23,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 6,
+      "3": 8,
+      "5": 9
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 34
+  },
+  {
+    "noOfBlocks": 22,
+    "cleared": false,
+    "colorIntegerMap": {
+      "2": 6,
+      "4": 7,
+      "5": 9
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 35
+  },
+  {
+    "noOfBlocks": 27,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 36
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 63,
+    "levelId": 37
+  },
+  {
+    "noOfBlocks": 32,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 38
+  },
+  {
+    "noOfBlocks": 31,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 39
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 66,
+    "levelId": 40
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 72,
+    "levelId": 41
+  },
+  {
+    "noOfBlocks": 20,
+    "cleared": false,
+    "colorIntegerMap": {
+      "2": 6,
+      "3": 6,
+      "4": 8
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 42
+  },
+  {
+    "noOfBlocks": 23,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 6,
+      "3": 8,
+      "4": 9
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 43
+  },
+  {
+    "noOfBlocks": 33,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 44
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 74,
+    "levelId": 45
+  },
+  {
+    "noOfBlocks": 39,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 46
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 77,
+    "levelId": 47
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 80,
+    "levelId": 48
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 84,
+    "levelId": 49
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 86,
+    "levelId": 50
+  },
+  {
+    "noOfBlocks": 21,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 6,
+      "2": 6,
+      "3": 9
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 51
+  },
+  {
+    "noOfBlocks": 43,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 52
+  },
+  {
+    "noOfBlocks": 40,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 53
+  },
+  {
+    "noOfBlocks": 21,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 6,
+      "2": 7,
+      "4": 8
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 54
+  },
+  {
+    "noOfBlocks": 47,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 55
+  },
+  {
+    "noOfBlocks": 50,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 56
+  },
+  {
+    "noOfBlocks": 52,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 57
+  },
+  {
+    "noOfBlocks": 24,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 7,
+      "2": 8,
+      "5": 9
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 58
+  },
+  {
+    "noOfBlocks": 51,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 59
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 91,
+    "levelId": 60
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 92,
+    "levelId": 61
+  },
+  {
+    "noOfBlocks": 23,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 7,
+      "2": 7,
+      "3": 9
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 62
+  },
+  {
+    "noOfBlocks": 57,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 63
+  },
+  {
+    "noOfBlocks": 22,
+    "cleared": false,
+    "colorIntegerMap": {
+      "2": 6,
+      "3": 8,
+      "4": 8
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 64
+  },
+  {
+    "noOfBlocks": 53,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 65
+  },
+  {
+    "noOfBlocks": 22,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 7,
+      "2": 7,
+      "4": 8
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 66
+  },
+  {
+    "noOfBlocks": 24,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 7,
+      "2": 8,
+      "3": 9
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 67
+  },
+  {
+    "noOfBlocks": 20,
+    "cleared": false,
+    "colorIntegerMap": {
+      "2": 6,
+      "4": 6,
+      "5": 8
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 68
+  },
+  {
+    "noOfBlocks": 56,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 69
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 93,
+    "levelId": 70
+  },
+  {
+    "noOfBlocks": 38,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 8,
+      "3": 8,
+      "4": 10,
+      "5": 12
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 71
+  },
+  {
+    "noOfBlocks": 37,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 8,
+      "2": 8,
+      "3": 10,
+      "4": 11
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 72
+  },
+  {
+    "noOfBlocks": 61,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 73
+  },
+  {
+    "noOfBlocks": 62,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 74
+  },
+  {
+    "noOfBlocks": 43,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 9,
+      "2": 10,
+      "3": 11,
+      "4": 13
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 75
+  },
+  {
+    "noOfBlocks": 43,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 9,
+      "3": 9,
+      "4": 12,
+      "5": 13
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 76
+  },
+  {
+    "noOfBlocks": 68,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 77
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 102,
+    "levelId": 78
+  },
+  {
+    "noOfBlocks": 43,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 8,
+      "3": 10,
+      "4": 12,
+      "5": 13
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 79
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 104,
+    "levelId": 80
+  },
+  {
+    "noOfBlocks": 46,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 9,
+      "3": 11,
+      "4": 13,
+      "5": 13
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 81
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 107,
+    "levelId": 82
+  },
+  {
+    "noOfBlocks": 45,
+    "cleared": false,
+    "colorIntegerMap": {
+      "2": 9,
+      "3": 11,
+      "4": 11,
+      "5": 14
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 83
+  },
+  {
+    "noOfBlocks": 45,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 8,
+      "2": 10,
+      "3": 13,
+      "5": 14
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 84
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 110,
+    "levelId": 85
+  },
+  {
+    "noOfBlocks": 71,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 86
+  },
+  {
+    "noOfBlocks": 73,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 87
+  },
+  {
+    "noOfBlocks": 45,
+    "cleared": false,
+    "colorIntegerMap": {
+      "2": 8,
+      "3": 11,
+      "4": 11,
+      "5": 15
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 88
+  },
+  {
+    "noOfBlocks": 45,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 8,
+      "3": 11,
+      "4": 12,
+      "5": 14
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 89
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 108,
+    "levelId": 90
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 112,
+    "levelId": 91
+  },
+  {
+    "noOfBlocks": 60,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 8,
+      "2": 9,
+      "3": 13,
+      "4": 14,
+      "5": 16
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 92
+  },
+  {
+    "noOfBlocks": 74,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 93
+  },
+  {
+    "noOfBlocks": 75,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 94
+  },
+  {
+    "noOfBlocks": 63,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 9,
+      "2": 11,
+      "3": 12,
+      "4": 14,
+      "5": 17
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 95
+  },
+  {
+    "noOfBlocks": 64,
+    "cleared": false,
+    "colorIntegerMap": {
+      "1": 9,
+      "2": 11,
+      "3": 12,
+      "4": 15,
+      "5": 17
+    },
+    "levelType": "COLORED_BLOCKS",
+    "noOfRows": 0,
+    "levelId": 96
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 119,
+    "levelId": 97
+  },
+  {
+    "noOfBlocks": 77,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 98
+  },
+  {
+    "noOfBlocks": 80,
+    "cleared": false,
+    "levelType": "BLOCKS",
+    "noOfRows": 0,
+    "levelId": 99
+  },
+  {
+    "noOfBlocks": 0,
+    "cleared": false,
+    "levelType": "FINISH_LINE",
+    "noOfRows": 120,
+    "levelId": 100
+  }
+]
